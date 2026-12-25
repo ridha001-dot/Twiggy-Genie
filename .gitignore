@@ -1,0 +1,12 @@
+.env
+frontend/.env
+node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/*.db
+backend/*.sqlite3
+data/*.zip
+.venv/
+venv/
